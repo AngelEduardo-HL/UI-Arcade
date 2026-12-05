@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Carga
   m_EditorClassIdentifier: Assembly-CSharp::Arcade.UI.AircraftProfile
   displayName: "Helic\xF3ptero de carga"
+  menuName: Carga
   description: "M\xE1s lento y resistente"
-  preview: {fileID: 21300000, guid: 8a4ff97eca50fe9419dd17b0ec97001c, type: 3}
+  preview: {fileID: 21300000, guid: c2e57813fcc085044aefec0c1d539fb8, type: 3}
   speed: 38
   handling: 42
   durability: 88
