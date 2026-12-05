@@ -829,7 +829,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -990,6 +990,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 859570473}
     m_Modifications:
+    - target: {fileID: 5321590387640923181, guid: 8260e920389bdee46bd546c756e38398, type: 3}
+      propertyPath: m_Color.a
+      value: 0.54509807
+      objectReference: {fileID: 0}
+    - target: {fileID: 6782263817815294629, guid: 8260e920389bdee46bd546c756e38398, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 7af72785570b21f4faf92ece11eed6c4, type: 3}
     - target: {fileID: 6905300598365711370, guid: 8260e920389bdee46bd546c756e38398, type: 3}
       propertyPath: m_Name
       value: SeleccionAeronave
