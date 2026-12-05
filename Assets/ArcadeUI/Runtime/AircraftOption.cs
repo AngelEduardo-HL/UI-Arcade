@@ -9,6 +9,7 @@ namespace Arcade.UI
         [SerializeField] Button button;
         [SerializeField] TMP_Text title;
         [SerializeField] TMP_Text description;
+        [SerializeField] Image thumbnail;
         [SerializeField] Image outline;
         [SerializeField] Image background;
         [SerializeField] GameObject selectedStripe;
@@ -23,8 +24,13 @@ namespace Arcade.UI
         {
             defaultBackground = background.color;
             defaultOutline = outline.color;
-            title.text = profile.DisplayName.ToUpperInvariant();
+            title.text = profile.MenuName;
             description.text = profile.Description;
+            if (thumbnail != null)
+            {
+                thumbnail.sprite = profile.Preview;
+                thumbnail.enabled = profile.Preview != null;
+            }
         }
 
         public void SetSelected(bool selected)

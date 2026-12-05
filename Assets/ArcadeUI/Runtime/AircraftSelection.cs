@@ -77,7 +77,7 @@ namespace Arcade.UI
 
             preview.sprite = Selected.Preview;
             preview.enabled = preview.sprite != null;
-            selectedName.text = Selected.DisplayName.ToUpperInvariant();
+            selectedName.text = Selected.DisplayName;
             selectedDescription.text = Selected.Description;
             SetRating(speedBar, speedLabel, Selected.Speed);
             SetRating(handlingBar, handlingLabel, Selected.Handling);

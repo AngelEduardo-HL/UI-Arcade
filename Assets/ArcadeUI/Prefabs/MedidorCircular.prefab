@@ -68,16 +68,16 @@ MonoBehaviour:
   display: 0
   plate:
     serializedVersion: 2
-    rgba: 4294638327
+    rgba: 4281147666
   ink:
     serializedVersion: 2
-    rgba: 4284963391
+    rgba: 4293383811
   edge:
     serializedVersion: 2
-    rgba: 4287990645
+    rgba: 4289042035
   sky:
     serializedVersion: 2
-    rgba: 4293320135
+    rgba: 4291276659
   ground:
     serializedVersion: 2
-    rgba: 4290038487
+    rgba: 4286289576
